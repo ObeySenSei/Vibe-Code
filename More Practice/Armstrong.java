@@ -22,7 +22,7 @@ public class Armstrong {
             int sum = 0;
 
             while (num > 0) {
-                int digit = num % 10;       // Get the last digit: 3, 5, 1
+                int digit = num % 10;
                 sum = sum + digit * digit * digit;
                 num = num / 10;             // Remove the last digit
             }
